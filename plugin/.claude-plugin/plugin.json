@@ -1,0 +1,20 @@
+{
+  "name": "atc",
+  "description": "Figma-to-code pipeline: implement, responsive, make-reports, update-component skills for Claude Code",
+  "version": "0.4.0",
+  "author": {
+    "name": "anhoev",
+    "email": "dev@categen.com"
+  },
+  "homepage": "https://github.com/anhoev/figma-tool",
+  "repository": "https://github.com/anhoev/figma-tool",
+  "license": "MIT",
+  "keywords": [
+    "figma",
+    "claude-code",
+    "responsive",
+    "playwright",
+    "gemini",
+    "tailwind"
+  ]
+}

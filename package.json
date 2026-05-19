@@ -1,0 +1,51 @@
+{
+  "name": "@atc-group/figma-tool",
+  "version": "0.4.0",
+  "description": "Installer for the `atc` Claude Code plugin (Figma-to-code skills) plus 5 callable subcommands (gemini-compare, gemini-responsive, convert-gradient, responsive-check, responsive-report).",
+  "type": "module",
+  "bin": {
+    "figma-tool": "bin/figma-tool.mjs"
+  },
+  "exports": {
+    "./convert-gradient": "./src/cmds/convert-gradient.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "plugin",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anhoev/figma-tool.git"
+  },
+  "homepage": "https://github.com/anhoev/figma-tool#readme",
+  "bugs": "https://github.com/anhoev/figma-tool/issues",
+  "keywords": [
+    "figma",
+    "claude-code",
+    "responsive",
+    "playwright",
+    "gemini",
+    "tailwind"
+  ],
+  "author": "anhoev <dev@categen.com>",
+  "license": "MIT",
+  "dependencies": {
+    "gradient-parser": "^1.2.0"
+  },
+  "peerDependencies": {
+    "playwright": ">=1.40.0"
+  },
+  "peerDependenciesMeta": {
+    "playwright": { "optional": true }
+  },
+  "scripts": {
+    "smoke": "bash scripts/smoke-test.sh"
+  }
+}

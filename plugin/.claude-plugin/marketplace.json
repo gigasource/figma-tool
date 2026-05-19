@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "atc",
+  "description": "ATC Group's Figma-to-code skills for Claude Code",
+  "owner": {
+    "name": "anhoev",
+    "url": "https://github.com/anhoev"
+  },
+  "plugins": [
+    {
+      "name": "atc",
+      "description": "Figma-to-code pipeline: implement, responsive, make-reports, update-component",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

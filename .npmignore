@@ -1,0 +1,7 @@
+# Internal dev-only files — not published to npm.
+scripts/sync-from-figma2.sh
+scripts/smoke-test.sh
+.github/
+.gitignore
+.DS_Store
+*.log
